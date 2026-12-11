@@ -2,6 +2,17 @@
 
 **Reproducible hybrid-compute experimentation.**
 
+[![CI](https://github.com/aaronphifer/variaq/actions/workflows/ci.yml/badge.svg)](https://github.com/aaronphifer/variaq/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aaronphifer/variaq?sort=semver)](https://github.com/aaronphifer/variaq/releases/latest)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)](pyproject.toml)
+[![License](https://img.shields.io/github/license/aaronphifer/variaq)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/aaronphifer/variaq?style=flat&logo=github)](https://github.com/aaronphifer/variaq/stargazers)
+
+[Quick start](#quick-start) · [Installation](#installation) · [Benchmark methodology](docs/scientific-benchmarks.md) · [Changelog](CHANGELOG.md)
+
+If VariaQ helps you run honest classical-versus-quantum comparisons, a GitHub
+star helps other researchers find it.
+
 VariaQ is a local-first, self-hostable platform for comparing classical,
 GPU-accelerated, and quantum computational methods under controlled,
 reproducible conditions.
